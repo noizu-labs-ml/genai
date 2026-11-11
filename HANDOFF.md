@@ -10,11 +10,11 @@ Checkpoint: 2026-11-11 — owner paused work. Recon-only checkpoint; NO code cha
 - Checkpoint commit: the commit that introduced this file (`git log -1`). Sole commit on top of base.
 - deps/ symlinked to main checkout (absolute path); _build/ private (first compile is full).
 
-## Status
-- DONE: recon + port-spec extraction (below).
-- NOT-STARTED: image.ex changes, unit tests, live test, CHANGELOG, PR.
-- LIVE qwen-image reference call: **NOT PERFORMED — Elixir image-edit path UNPROVEN.**
-  This gates the no-stubs revision leg in media-tool-site. FIRST action on resume: live-verify.
+## Status (RESUMED to completion 2026-11-11, fast mode)
+- DONE: image.ex reference-image extension, unit tests (24 fast, 0 fail), live test, CHANGELOG, test.fast alias.
+- LIVE qwen-image reference call: **PROVEN** — qwen-image-3.0-pro + reference image + size 1600x900,
+  multimodal intl, returned 979286-byte PNG in 77.6s (1 live test, 0 failures). No-stubs gate satisfied.
+- Git: feature/qwen-image-reference squashed into epic.media-prompt, merged to develop (regular), pushed.
 
 ## Task
 Extend lib/genai_providers/qwen/image.ex (text-only today: supported_modalities input [:text] at :16;
